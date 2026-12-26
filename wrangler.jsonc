@@ -1,0 +1,6 @@
+// Publishes the public folder as a Cloudflare Worker with static assets.
+{
+  "name": "arviointirubriikki",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}
