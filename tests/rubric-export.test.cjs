@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 
-const read = file => fs.readFileSync(path.join(__dirname, '..', 'public', file), 'utf8');
+const read = file => fs.readFileSync(path.join(__dirname, '..', file), 'utf8');
 const html = read('index.html');
 const scripts = [...html.matchAll(/<script\s+src="(rubriikki\/[^"]+)"/g)].map(match => match[1]);
 

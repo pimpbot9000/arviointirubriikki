@@ -1,6 +1,6 @@
 # Rubriikkien muokkaaminen
 
-Jokaisella työllä on oma YAML-tiedosto kansiossa `public/rubriikit`. Muokkaa sen pistekuvauksia ja palautteita suoraan. Valikon järjestys tulee tiedostosta `index.json`.
+Jokaisella työllä on oma YAML-tiedosto kansiossa `rubriikit`. Muokkaa sen pistekuvauksia ja palautteita suoraan. Valikon järjestys tulee tiedostosta `index.json`.
 
 ## Luokka-aste
 
